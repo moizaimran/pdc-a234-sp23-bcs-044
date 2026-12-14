@@ -1,0 +1,55 @@
+20:13:45.387 node3: UP on 127.0.0.1:9003
+20:13:45.387 node4: UP on 127.0.0.1:9004
+20:13:45.393 node0: UP on 127.0.0.1:9000
+20:13:45.406 node1: UP on 127.0.0.1:9001
+20:13:45.411 node2: UP on 127.0.0.1:9002
+20:13:46.394 node0: START ELECTION (reason: startup)
+20:13:46.394 node0: SEND ELECTION to node1
+20:13:46.399 node1: RECV ELECTION from node0 -> SEND OK to node0
+20:13:46.400 node1: START ELECTION (reason: ELECTION from node0)
+20:13:46.400 node1: SEND ELECTION to node2
+20:13:46.400 node0: RECV OK from node1
+20:13:46.400 node0: SEND ELECTION to node2
+20:13:46.403 node2: RECV ELECTION from node0 -> SEND OK to node0
+20:13:46.403 node2: START ELECTION (reason: ELECTION from node0)
+20:13:46.404 node2: SEND ELECTION to node3
+20:13:46.404 node0: RECV OK from node2
+20:13:46.404 node0: SEND ELECTION to node3
+20:13:46.406 node3: RECV ELECTION from node0 -> SEND OK to node0
+20:13:46.404 node2: RECV ELECTION from node1 -> SEND OK to node1
+20:13:46.407 node0: RECV OK from node3
+20:13:46.407 node0: SEND ELECTION to node4
+20:13:46.407 node1: RECV OK from node2
+20:13:46.407 node1: SEND ELECTION to node3
+20:13:46.408 node4: RECV ELECTION from node0 -> SEND OK to node0
+20:13:46.408 node4: START ELECTION (reason: ELECTION from node0)
+20:13:46.408 node4: DECLARE SELF LEADER
+20:13:46.406 node3: START ELECTION (reason: ELECTION from node0)
+20:13:46.409 node3: SEND ELECTION to node4
+20:13:46.411 node0: RECV COORDINATOR from node4 (new leader = node4)
+20:13:46.411 node4: SEND COORDINATOR to node0
+20:13:46.412 node3: RECV ELECTION from node1 -> SEND OK to node1
+20:13:46.408 node3: RECV ELECTION from node2 -> SEND OK to node2
+20:13:46.413 node0: RECV OK from node4
+20:13:46.413 node4: RECV ELECTION from node3 -> SEND OK to node3
+20:13:46.413 node2: RECV OK from node3
+20:13:46.413 node2: SEND ELECTION to node4
+20:13:46.414 node1: RECV COORDINATOR from node4 (new leader = node4)
+20:13:46.414 node3: RECV OK from node4
+20:13:46.415 node1: RECV OK from node3
+20:13:46.415 node1: SEND ELECTION to node4
+20:13:46.415 node3: RECV COORDINATOR from node4 (new leader = node4)
+20:13:46.415 node4: RECV ELECTION from node2 -> SEND OK to node2
+20:13:46.416 node4: SEND COORDINATOR to node1
+20:13:46.416 node4: RECV ELECTION from node1 -> SEND OK to node1
+20:13:46.417 node2: RECV OK from node4
+20:13:46.416 node4: SEND COORDINATOR to node3
+20:13:46.418 node2: RECV COORDINATOR from node4 (new leader = node4)
+20:13:46.418 node2: RECV COORDINATOR from node4 (new leader = node4)
+20:13:46.419 node4: SEND COORDINATOR to node2
+20:13:46.419 node4: SEND COORDINATOR to node2
+20:13:46.418 node1: RECV COORDINATOR from node4 (new leader = node4)
+20:13:46.420 node3: RECV COORDINATOR from node4 (new leader = node4)
+20:13:46.420 node4: SEND COORDINATOR to node1
+20:13:46.418 node1: RECV OK from node4
+20:13:46.420 node4: SEND COORDINATOR to node3
