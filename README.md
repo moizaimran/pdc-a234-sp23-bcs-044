@@ -1,5 +1,5 @@
-# pdc-a234-sp23-bcs-036 — CSC334 Assignment 3 & 4
-Laiba Adil · SP23-BCS-036 · COMSATS University Islamabad
+# pdc-a234-sp23-bcs-044 — CSC334 Assignment 3 & 4
+Moiza Imran · SP23-BCS-044 · COMSATS University Islamabad
 
 | Part | Folder | Run |
 |---|---|---|
